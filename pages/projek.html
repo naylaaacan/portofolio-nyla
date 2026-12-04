@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projek - Nayla</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Lemon&family=Roboto+Serif:opsz,wdth,wght@8..144,50..150,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../css/projek.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="nav-left">
+        <a class="logo" href="../index.html#home" aria-label="Halaman utama">
+          <img src="../assets/images/ikon.png" alt="Logo portfolio">
+        </a>
+        <a class="brand" href="../index.html#home">Nayla</a>
+      </div>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="menu">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#about">About me</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#kontak">Kontak</a></li>
+          <li><a href="./projek.html" class="active" aria-current="page">Projek</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <form class="search" onsubmit="return false;">
+          <input type="text" aria-label="Cari" placeholder="Cari...">
+          <button type="submit" aria-label="Cari"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+
+        <button class="moon-button" id="themeToggle" type="button" aria-label="Mode gelap" aria-pressed="false" title="Ganti ke mode gelap">
+          <span aria-hidden="true"></span>
+        </button>
+
+        <button class="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- JUDUL -->
+    <h1 class="title">my projek</h1>
+
+    <div class="cards-wrap">
+      <!-- KARTU 1 -->
+      <article class="card card-1">
+        <img src="../assets/images/Screenshot 2026-11-20 133906.png" alt="Jurnal harian PKL" class="thumb">
+        <h2 class="name pink">jurnal harian PKL</h2>
+        <p class="desc dark">Website untuk mencatat kegiatan harian selama Praktik Kerja Lapangan (PKL) di UMB</p>
+        <a href="./projek/jurnal.html" class="btn">Lihat Projek <span>&#10230;</span></a>
+      </article>
+
+      <!-- KARTU 2 -->
+      <article class="card card-2">
+        <img src="../assets/images/Screenshot 2026-11-20 134730.png" alt="Web Nexora" class="thumb">
+        <h2 class="name blue">Web Nexora</h2>
+        <p class="desc light">Website sederhana yang berisi informasi tentang NEXORA, seperti profil, layanan, dan kontak</p>
+        <a href="./projek/nexora.html" class="btn">Lihat Projek <span>&#10230;</span></a>
+      </article>
+
+      <!-- KARTU 3 -->
+      <article class="card card-3">
+        <img src="../assets/images/Screenshot 2026-11-20 134802.png" alt="Latihan HTML" class="thumb">
+        <h2 class="name cyan">Latihan HTML</h2>
+        <p class="desc light center">Latihan dan belajar</p>
+        <a href="./projek/latihan.html" class="btn">Lihat Projek <span>&#10230;</span></a>
+      </article>
+
+      <!-- KARTU 4 -->
+      <article class="card card-4">
+        <img src="../assets/images/Screenshot 2026-11-20 134829.png" alt="Kuis interaktif" class="thumb">
+        <h2 class="name pink serif">Kuis interaktif</h2>
+        <p class="desc light serif">Website kuis sederhana untuk menguji seberapa kenal kamu dengan Nayla</p>
+        <a href="./projek/kuis.html" class="btn">Lihat Projek <span>&#10230;</span></a>
+      </article>
+    </div>
+
+  </div>
+
+  <!-- latar penuh layar -->
+  <img src="../assets/images/download (23).png" alt="" class="bg-film" aria-hidden="true">
+  <img src="../assets/images/download (8).png" alt="" class="person person-left" aria-hidden="true">
+  <img src="../assets/images/download (8).png" alt="" class="person person-right" aria-hidden="true">
+
+  <script src="../js/portfolio.js"></script>
+</body>
+</html>

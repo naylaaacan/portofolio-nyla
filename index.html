@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Nayla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Cinzel:wght@700;800&family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@600;700&family=Inter:wght@400;500;700&family=Lemon&family=Patrick+Hand&family=Playfair+Display:wght@500;600;700&family=Poppins:ital,wght@1,800&family=Share+Tech&family=Sniglet:wght@400;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <!-- Simbol bintang SVG untuk section Skills -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="star" viewBox="0 0 100 100">
+        <path
+          d="M50 8 C56 8 60 30 66 34 C72 38 92 34 94 40 C96 47 78 58 77 65 C76 72 88 90 82 94 C76 98 58 82 50 82 C42 82 24 98 18 94 C12 90 24 72 23 65 C22 58 4 47 6 40 C8 34 28 38 34 34 C40 30 44 8 50 8 Z" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- STICKY NAVBAR -->
+  <div class="nav-shell">
+    <header class="navbar">
+      <a class="logo" href="#home" aria-label="Halaman utama">
+        <img src="./assets/images/ikon.png" alt="Logo portfolio Nayla">
+      </a>
+
+      <a href="#home" class="brand">Nayla</a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#home" class="active" aria-current="page">Home</a>
+        <a href="#about">About me</a>
+        <a href="#skills">Skills</a>
+        <a href="#kontak">Kontak</a>
+        <a href="./pages/projek.html">Projek</a>
+      </nav>
+
+      <div class="nav-right">
+        <form class="search-box" onsubmit="return false;">
+          <input type="search" aria-label="Cari di portfolio" placeholder="Cari...">
+          <button type="submit" class="search-btn" aria-label="Cari">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              aria-hidden="true">
+              <circle cx="10" cy="10" r="6.5"></circle>
+              <path d="m15 15 6 6"></path>
+            </svg>
+          </button>
+        </form>
+
+        <button class="moon-button" id="themeToggle" type="button" aria-label="Mode gelap" aria-pressed="false"
+          title="Ganti ke mode gelap">
+          <span aria-hidden="true"></span>
+        </button>
+
+        <button class="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <main class="landing-main">
+
+    <!-- =====================================
+         SECTION 1: HOME / PERKENALAN
+    ====================================== -->
+    <section class="page home-section" id="home" aria-label="Beranda">
+      <div class="vine vine-left" aria-hidden="true">
+        <span style="--i: 0">☘</span>
+        <span style="--i: 1">☘</span>
+        <span style="--i: 2">☘</span>
+        <span style="--i: 3">☘</span>
+        <span style="--i: 4">☘</span>
+        <span style="--i: 5">☘</span>
+        <span style="--i: 6">☘</span>
+        <span style="--i: 7">☘</span>
+        <span style="--i: 8">☘</span>
+        <span class="flower" style="--i: 1.2">✿</span>
+        <span class="flower" style="--i: 5.8">✿</span>
+      </div>
+
+      <div class="vine vine-right" aria-hidden="true">
+        <span style="--i: 0">☘</span>
+        <span style="--i: 1">☘</span>
+        <span style="--i: 2">☘</span>
+        <span style="--i: 3">☘</span>
+        <span style="--i: 4">☘</span>
+        <span style="--i: 5">☘</span>
+        <span style="--i: 6">☘</span>
+        <span style="--i: 7">☘</span>
+        <span class="flower" style="--i: 1">✿</span>
+        <span class="flower" style="--i: 5.5">✿</span>
+      </div>
+
+      <div class="welcome">
+        <div class="brush brush-left" aria-hidden="true"></div>
+        <span class="starfish" aria-hidden="true">✯</span>
+        <h1>WELCOME TO MY WORLD ♡</h1>
+        <span class="starfish" aria-hidden="true">✯</span>
+        <div class="brush brush-right" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero" aria-label="Perkenalan">
+        <div class="intro-card">
+          <p>
+            Halo, perkenalkan saya <strong>Naylaaa</strong>
+            <span class="wave" aria-label="melambaikan tangan">👋</span>
+          </p>
+
+          <p>
+            Selamat datang di portfolio pribadi saya. Di sini, saya ingin
+            berbagi cerita tentang diri saya, minat, hobi, kemampuan, serta
+            berbagai karya dan pengalaman yang telah saya lalui.
+          </p>
+
+          <p>
+            Portfolio ini menjadi ruang untuk menunjukkan kreativitas,
+            mengenal potensi diri, dan menyimpan setiap proses perjalanan
+            saya untuk terus berkembang.♡ ✧ ⋆ ˚｡⋆ ❀ ❁
+          </p>
+
+          <div class="intro-sticker" aria-hidden="true">
+            ♬
+            <small>dream</small>
+          </div>
+        </div>
+
+        <figure class="portrait">
+          <p class="hello">hello !!</p>
+          <img class="main-photo" src="./assets/images/6.jpg" alt="Foto profil Leandro">
+          <div class="photo-decor" aria-hidden="true">
+            ☕ 🧸 ▤ 🦋 🤎
+          </div>
+        </figure>
+      </div>
+
+      <div class="scrapbook" aria-label="Pesan pembuka">
+        <p class="portfolio-word" aria-hidden="true">
+          porto<br>folio
+        </p>
+
+        <blockquote class="quote">
+          “Semoga kamu senang<br>
+          mengenal diriku lebih dekat.<br>
+          Sampai bertemu di cerita<br>
+          berikutnya! ♡” 🤎🤗🤗
+        </blockquote>
+
+        <p class="tagline">
+          Mari mengenal Naylaaa <br>lebih dekat!</br> ✨
+        </p>
+
+        <div class="note">
+          <p>
+            Terima kasih sudah meluangkan waktu untuk membaca sedikit
+            cerita tentangku. Semoga ada hal menarik yang bisa kamu
+            temukan di dalamnya. ♡
+          </p>
+        </div>
+
+        <figure class="polaroid">
+          <img src="./assets/images/7.jpg" alt="Foto Leandro dalam bingkai polaroid" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="stones" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </section>
+
+    <!-- =====================================
+         SECTION 2: ABOUT ME
+    ====================================== -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="about-canvas">
+
+        <div class="deco warm-top-left" aria-hidden="true"></div>
+        <div class="deco petal petal-1" aria-hidden="true"></div>
+        <div class="deco petal petal-2" aria-hidden="true"></div>
+        <div class="deco petal petal-3" aria-hidden="true"></div>
+        <div class="deco bubble bubble-1" aria-hidden="true"></div>
+        <div class="deco bubble bubble-2" aria-hidden="true"></div>
+
+        <svg class="deco top-waves" viewBox="0 0 150 30" aria-hidden="true">
+          <path d="M2 18Q30 0 60 12T120 12T148 4"></path>
+          <path d="M2 24Q30 6 60 18T120 18T148 10"></path>
+          <path d="M12 28Q40 12 70 22T130 22"></path>
+        </svg>
+
+        <div class="deco cookies-tl" aria-hidden="true">
+          <img class="cookie-img c-tl-1" src="./assets/images/download (24).png" alt="" loading="lazy">
+          <img class="cookie-img c-tl-2" src="./assets/images/download (24).png" alt="" loading="lazy">
+        </div>
+        <div class="deco cookies-tr" aria-hidden="true">
+          <img class="cookie-img c-tr-1" src="./assets/images/download (24).png" alt="" loading="lazy">
+          <img class="cookie-img c-tr-2" src="./assets/images/download (24).png" alt="" loading="lazy">
+        </div>
+
+        <svg class="deco bottom-loops" viewBox="0 0 1021 120" preserveAspectRatio="none" aria-hidden="true">
+          <path
+            d="M0 118C40 40 120 10 190 70S240 120 200 80S210 15 270 40S350 118 420 100S520 40 560 20S620 20 680 100S720 118 740 70S790 20 840 70S900 118 1021 90">
+          </path>
+        </svg>
+
+        <svg class="deco wave-lines-bl" viewBox="0 0 140 180" aria-hidden="true">
+          <path class="line-orange" d="M6 12C55 32 32 82 78 102S92 152 126 176"></path>
+          <path class="line-cream" d="M2 42C44 62 24 108 66 128S78 164 106 180"></path>
+        </svg>
+
+        <svg class="deco brush-br" viewBox="0 0 80 260" aria-hidden="true">
+          <path d="M44 10C18 48 64 78 26 116S62 174 28 214S52 242 36 256"></path>
+        </svg>
+
+        <!-- ID CARD LANYARD INTERAKTIF -->
+        <div class="lanyard-anchor" id="lanyardAnchor">
+          <div class="lanyard-strap" id="lanyardStrap"></div>
+
+          <div class="id-card-rig" id="idCardRig" title="Tarik &amp; goyangkan ID Card!">
+            <div class="metal-clip">
+              <div class="clip-ring"></div>
+              <div class="clip-hook"></div>
+            </div>
+
+            <span class="id-star-gold" aria-hidden="true">★</span>
+
+            <div class="id-choco-stickers" aria-hidden="true">
+              <span class="choco-sq sq-pink"></span>
+              <span class="choco-sq sq-brown"></span>
+            </div>
+
+            <div class="id-card-body">
+              <div class="id-slot"></div>
+              <div class="id-photo-box">
+                <img src="./assets/images/nayla.jpeg" alt="Foto ID Card" draggable="false" loading="lazy">
+              </div>
+            </div>
+
+            <div class="id-mini-circle">
+              <img src="./assets/images/2.jpg" alt="Foto Mini" draggable="false" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <!-- KONTEN UTAMA ABOUT ME -->
+        <div class="about-content">
+          <div class="about-pill-header">
+            <h2 id="about-heading">ABOUT <span class="me-red">ME</span></h2>
+            <span class="brown-heart" aria-hidden="true">🤎</span>
+          </div>
+
+          <div class="about-text-block">
+            <p class="intro-line">Kenali Saya Lebih Dekat! ♡</p>
+
+            <p class="para">
+              Halo! Perkenalkan, nama saya Naylaa. Saya adalah pribadi yang senang mencoba hal-hal baru, memiliki rasa
+              ingin tahu yang tinggi, serta selalu tertarik untuk mempelajari berbagai hal. Saya percaya bahwa setiap
+              orang memiliki perjalanan dan impian masing-masing. Oleh karena itu, saya selalu berusaha mengembangkan
+              kemampuan diri, menambah pengalaman, dan menjadi pribadi yang lebih baik.
+            </p>
+
+            <p class="section-heading">✦ Biodata Diri</p>
+            <ul class="bio-list">
+              <li>Nama Lengkap: Nayla Putri Nurhasana</li>
+              <li>Tempat, Tanggal Lahir: 24 November 2008</li>
+              <li>Alamat: Palopo</li>
+              <li>Hobi: memasak, baca novel, dan nonton drakor</li>
+              <li>Cita-cita: Jadi orang sukses</li>
+            </ul>
+
+            <p class="section-heading">✦ Kepribadian</p>
+            <p class="para">
+              Saya merupakan pribadi yang senang belajar, mudah beradaptasi, dan terbuka terhadap pengalaman baru. Saya
+              juga berusaha menjadi seseorang yang bertanggung jawab dan tidak mudah menyerah dalam menghadapi
+              tantangan.
+            </p>
+
+            <p class="section-heading heart-heading">
+              <span class="side-brown-heart" aria-hidden="true">🤎</span>
+              ✦ Cita-cita dan Harapan
+            </p>
+            <p class="para">
+              Saya memiliki impian untuk meraih kesuksesan dan membanggakan orang-orang terdekat. Saya ingin terus
+              belajar, mengembangkan potensi diri, serta mewujudkan cita-cita melalui usaha, doa, dan kerja keras.
+              “Jangan takut bermimpi besar, karena setiap kesuksesan selalu dimulai dari langkah kecil.” <span
+                class="inline-heart">🤎</span>
+            </p>
+          </div>
+
+          <div class="bottom-star-stickers" aria-hidden="true">
+            <img class="star-sticker-img"
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 70'><polygon points='35,6 43,23 62,25 48,38 52,57 35,48 18,57 22,38 8,25 27,23' fill='%23ffe699' stroke='%23e0b85c' stroke-width='2'/><circle cx='30' cy='34' r='2' fill='%234a2e1b'/><circle cx='40' cy='34' r='2' fill='%234a2e1b'/><polygon points='85,8 93,25 112,27 98,40 102,59 85,50 68,59 72,40 58,27 77,25' fill='%23c68b63' stroke='%238c5838' stroke-width='2'/><circle cx='80' cy='36' r='2' fill='%23fff'/><circle cx='90' cy='36' r='2' fill='%23fff'/></svg>"
+              alt="">
+          </div>
+        </div>
+
+        <!-- GALERI FOTO KANAN -->
+        <aside class="right-photos" aria-label="Galeri Foto">
+          <img class="croissant-sticker"
+            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 50'><ellipse cx='40' cy='28' rx='28' ry='14' fill='%23e8a458' stroke='%23a66324' stroke-width='2'/><path d='M24 20q16-8 32 0M20 28q20-6 40 0' stroke='%23a66324' stroke-width='2' fill='none'/></svg>"
+            alt="">
+
+          <div class="circle-photo-main">
+            <img src="./assets/images/3.jpg" alt="Foto Leandro" loading="lazy">
+          </div>
+
+          <div class="circle-photo-sub">
+            <img src="./assets/images/44.jpg" alt="Foto Tambahan" loading="lazy">
+          </div>
+
+          <div class="yellow-stars-right" aria-hidden="true">
+            <span class="ystar y-sm">★</span>
+            <span class="ystar y-lg">★</span>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- =====================================
+         SECTION 3: SKILLS
+    ====================================== -->
+    <section class="skills-section" id="skills" aria-labelledby="skills-heading">
+      <div class="hanging hanging-left" aria-hidden="true">
+        <span class="string" style="height:60px"></span>
+        <svg class="mini-star">
+          <use href="#star" />
+        </svg>
+      </div>
+      <div class="hanging hanging-left2" aria-hidden="true">
+        <span class="string" style="height:130px"></span>
+        <svg class="mini-star">
+          <use href="#star" />
+        </svg>
+      </div>
+      <div class="hanging hanging-right" aria-hidden="true">
+        <span class="string" style="height:110px"></span>
+        <svg class="mini-star">
+          <use href="#star" />
+        </svg>
+      </div>
+
+      <div class="skills-stage">
+        <svg class="skill-wave wave-left" viewBox="0 0 300 300" fill="none" aria-hidden="true">
+          <path d="M0 10 C60 40 40 110 120 110 C190 110 200 140 190 190 C180 240 200 270 210 300" />
+        </svg>
+        <svg class="skill-wave wave-right" viewBox="0 0 300 300" fill="none" aria-hidden="true">
+          <path d="M300 20 C240 40 230 0 170 10 C110 20 160 80 110 100 C60 120 40 180 50 300" />
+        </svg>
+
+        <svg class="big-star star-1" aria-hidden="true">
+          <use href="#star" />
+        </svg>
+        <svg class="big-star star-2" aria-hidden="true">
+          <use href="#star" />
+        </svg>
+        <svg class="big-star star-3" aria-hidden="true">
+          <use href="#star" />
+        </svg>
+
+        <div class="skills-title">
+          <h2 id="skills-heading">My Skills ♡ 7</h2>
+          <p>A little collection of my abilities and creativity.</p>
+          <span class="sparkle s-left" aria-hidden="true">✧</span>
+          <span class="sparkle s-right" aria-hidden="true">✧</span>
+        </div>
+
+        <svg class="skill-arrows" viewBox="0 0 1300 720" aria-hidden="true">
+          <defs>
+            <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8"
+              orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10" fill="none" stroke="currentColor" stroke-width="1.5" />
+            </marker>
+          </defs>
+          <line x1="551" y1="218" x2="461" y2="153" marker-end="url(#head)" />
+          <line x1="813" y1="202" x2="908" y2="137" marker-end="url(#head)" />
+          <line x1="536" y1="312" x2="461" y2="317" marker-end="url(#head)" />
+          <line x1="848" y1="312" x2="921" y2="314" marker-end="url(#head)" />
+          <line x1="560" y1="403" x2="490" y2="465" marker-end="url(#head)" />
+          <line x1="826" y1="402" x2="928" y2="460" marker-end="url(#head)" />
+          <line x1="698" y1="443" x2="697" y2="513" marker-end="url(#head)" />
+        </svg>
+
+        <div class="skill-photo">
+          <img src="./assets/images/7.jpg" alt="Foto profil" loading="lazy">
+          <span class="spark spark-big" aria-hidden="true">✦</span>
+          <span class="spark spark-small" aria-hidden="true">✦</span>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card c1">
+            <h3 class="badge">01. Creativity ✧</h3>
+            <p>Kemampuan untuk menciptakan ide-ide baru, berpikir kreatif, dan menghasilkan sesuatu yang menarik.</p>
+          </article>
+
+          <article class="skill-card c2">
+            <h3 class="badge">02. Communication ♡</h3>
+            <p>Kemampuan menyampaikan pendapat, berbicara dengan sopan, dan berinteraksi dengan orang lain.</p>
+          </article>
+
+          <article class="skill-card c3">
+            <h3 class="badge">03. Teamwork ☁️</h3>
+            <p>Kemampuan bekerja sama dalam kelompok, saling membantu, dan menghargai pendapat orang lain.</p>
+          </article>
+
+          <article class="skill-card c4">
+            <h3 class="badge">04. Responsibility ☆</h3>
+            <p>Kemampuan menjalankan tugas dengan baik serta menyelesaikan tanggung jawab tepat waktu.</p>
+          </article>
+
+          <article class="skill-card c5">
+            <h3 class="badge">05. Time Management ⏳</h3>
+            <p>Kemampuan mengatur waktu dan menentukan prioritas agar kegiatan berjalan dengan teratur.</p>
+          </article>
+
+          <article class="skill-card c6">
+            <h3 class="badge">06. Adaptability ୧</h3>
+            <p>Kemampuan menyesuaikan diri dengan lingkungan, situasi, dan pengalaman baru.</p>
+          </article>
+
+          <article class="skill-card c7">
+            <h3 class="badge">07. Design Creativity 🎀</h3>
+            <p>Kemampuan mengembangkan ide visual, memilih warna, dan membuat tampilan yang menarik.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================
+         SECTION 4: KONTAK
+    ====================================== -->
+    <section class="kontak-section" id="kontak" aria-labelledby="kontak-heading">
+      <div class="kontak-edge" aria-hidden="true">
+        <img src="./assets/images/download (6).png" alt="" class="deco-letters" loading="lazy">
+        <img src="./assets/images/download (24).png" alt="" class="cookie cookie-1" loading="lazy">
+        <img src="./assets/images/download (24).png" alt="" class="cookie cookie-2" loading="lazy">
+
+        <svg class="kontak-wave" viewBox="0 0 210 300">
+          <path
+            d="M210 60 C170 60 140 0 95 5 C55 10 25 60 20 110 C15 160 0 190 25 230 C55 275 105 240 140 260 C175 280 190 285 210 295" />
+        </svg>
+
+        <div class="corner corner-left"></div>
+        <div class="corner corner-right"></div>
+      </div>
+
+      <div class="kontak-canvas">
+        <h2 class="kontak-title" id="kontak-heading">my contact</h2>
+
+        <div class="pill-wrap">
+          <div class="pill">LET'S STAY CONNECTED! <span>&#10023;</span></div>
+          <img src="./assets/images/download (5).png" alt="" class="strawberry" aria-hidden="true" loading="lazy">
+        </div>
+
+        <svg class="k-sparkle k-sparkle-1" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 2 C54 38 62 46 98 50 C62 54 54 62 50 98 C46 62 38 54 2 50 C38 46 46 38 50 2Z" />
+        </svg>
+        <svg class="k-sparkle k-sparkle-2" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 2 C54 38 62 46 98 50 C62 54 54 62 50 98 C46 62 38 54 2 50 C38 46 46 38 50 2Z" />
+        </svg>
+        <svg class="k-sparkle k-sparkle-3" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 2 C54 38 62 46 98 50 C62 54 54 62 50 98 C46 62 38 54 2 50 C38 46 46 38 50 2Z" />
+        </svg>
+        <svg class="k-sparkle k-sparkle-4" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 2 C54 38 62 46 98 50 C62 54 54 62 50 98 C46 62 38 54 2 50 C38 46 46 38 50 2Z" />
+        </svg>
+
+        <div class="burst-wrap">
+          <div class="burst"></div>
+          <p class="burst-text">"Senang bisa mengenal orang baru dan berbagi cerita dengan kalian!"<br>
+            With love,<br>
+            Naynay &#9825;</p>
+        </div>
+
+        <div class="blob">
+          <p>Terima kasih sudah mengunjungi portfolio saya. Jika kamu ingin mengenal saya lebih jauh, berbagi cerita,
+            atau sekadar menyapa, jangan ragu untuk menghubungi saya melalui kontak ini.</p>
+        </div>
+
+        <svg class="k-arrow" viewBox="0 0 180 14" aria-hidden="true">
+          <line x1="0" y1="7" x2="176" y2="7" />
+          <polyline points="168,1 177,7 168,13" />
+        </svg>
+
+        <div class="social-icons">
+          <a href="mailto:leandro@gmail.com" class="icon icon-1" aria-label="Email">
+            <svg class="gmail" viewBox="0 0 48 36">
+              <path d="M3 36 V8 L12 15 V36 Z" fill="#4285F4" />
+              <path d="M36 36 V15 L45 8 V36 Z" fill="#34A853" />
+              <path d="M12 15 L24 24 L36 15 V5 L24 14 L12 5 Z" fill="#EA4335" />
+              <path d="M3 8 V5 C3 1 7 -1 10 1 L12 3 V15 Z" fill="#C5221F" />
+              <path d="M45 8 V5 C45 1 41 -1 38 1 L36 3 V15 Z" fill="#FBBC04" />
+            </svg>
+          </a>
+          <a href="https://instagram.com/usernameleo" class="icon icon-2" aria-label="Instagram" target="_blank"
+            rel="noopener noreferrer">
+            <span class="ig"><i class="fa-brands fa-instagram"></i></span>
+          </a>
+          <a href="https://tiktok.com/@usernameleo" class="icon icon-3" aria-label="TikTok" target="_blank"
+            rel="noopener noreferrer">
+            <span class="tt"><i class="fa-brands fa-tiktok"></i></span>
+          </a>
+          <a href="https://wa.me/628123456789" class="icon icon-4" aria-label="WhatsApp" target="_blank"
+            rel="noopener noreferrer">
+            <span class="wa"><i class="fa-brands fa-whatsapp"></i></span>
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="dots"></div>
+          <img src="./assets/images/download (11).png" alt="" class="flowers" aria-hidden="true" loading="lazy">
+
+          <div class="info info-1">
+            <span>&#9825; EMAIL</span>
+            <a href="mailto:leandro@gmail.com" class="underline">naylaputri241107@gmail.com</a>
+          </div>
+          <div class="info info-2">
+            <span>&#9825; INSTAGRAM</span>
+            <span>@naylagituloh</span>
+          </div>
+          <div class="info info-3">
+            <span>&#9825; TIKTOK</span>
+            <span>@naynay</span>
+          </div>
+          <div class="info info-4">
+            <span>&#9825; WHATSAPP</span>
+            <span>082196583585</span>
+          </div>
+        </div>
+
+        <img src="./assets/images/download (2).png" alt="Foto Leo" class="k-photo" loading="lazy">
+        <img src="./assets/images/download (7).png" alt="" class="bear" aria-hidden="true" loading="lazy">
+
+        <svg class="splash" viewBox="0 0 90 85" aria-hidden="true">
+          <line x1="10" y1="45" x2="6" y2="28" />
+          <line x1="26" y1="50" x2="36" y2="6" />
+          <line x1="40" y1="58" x2="62" y2="40" />
+          <line x1="48" y1="78" x2="78" y2="62" />
+        </svg>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="./js/portfolio.js"></script>
+  <script>
+    /* Fisika Tarik & Goyangkan ID Card (Spring + Pendulum) */
+    (function () {
+      const rig = document.getElementById("idCardRig");
+      const strap = document.getElementById("lanyardStrap");
+      if (!rig || !strap) return;
+
+      let isDragging = false;
+      let startX = 0, startY = 0;
+      let posX = 0, posY = 0;
+      let velX = 0, velY = 0;
+      let angle = 0, velAngle = 0;
+
+      const stiffness = 0.08;
+      const damping = 0.86;
+
+      function getBaseStrapHeight() {
+        return Math.max(40, strap.offsetHeight || 68);
+      }
+
+      function onPointerDown(e) {
+        isDragging = true;
+        rig.classList.add("dragging");
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        startX = clientX - posX;
+        startY = clientY - posY;
+      }
+
+      function onPointerMove(e) {
+        if (!isDragging) return;
+        e.preventDefault();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+
+        const nextX = clientX - startX;
+        const nextY = clientY - startY;
+
+        const maxPull = window.innerWidth <= 960 ? 70 : 160;
+        const clampedX = Math.max(-maxPull, Math.min(maxPull, nextX));
+        const clampedY = Math.max(-30, Math.min(120, nextY));
+
+        velX = (clampedX - posX) * 0.6;
+        velY = (clampedY - posY) * 0.6;
+        posX = clampedX;
+        posY = clampedY;
+
+        angle = Math.max(-28, Math.min(28, -posX * 0.14));
+      }
+
+      function onPointerUp() {
+        if (!isDragging) return;
+        isDragging = false;
+        rig.classList.remove("dragging");
+        velAngle = -posX * 0.05;
+      }
+
+      function animate() {
+        if (!isDragging) {
+          const forceX = -posX * stiffness;
+          const forceY = -posY * stiffness;
+          velX = (velX + forceX) * damping;
+          velY = (velY + forceY) * damping;
+          posX += velX;
+          posY += velY;
+
+          const targetAngle = -posX * 0.14;
+          const forceAngle = (targetAngle - angle) * 0.12;
+          velAngle = (velAngle + forceAngle) * 0.88;
+          angle += velAngle;
+        }
+
+        rig.style.transform = `translate(${posX}px, ${posY}px) rotate(${angle}deg)`;
+
+        const baseStrapHeight = getBaseStrapHeight();
+        const strapAngle = Math.atan2(-posX, baseStrapHeight + posY) * (180 / Math.PI);
+        const strapStretch = Math.hypot(posX, baseStrapHeight + posY) / baseStrapHeight;
+        strap.style.transform = `translateX(-50%) rotate(${strapAngle}deg) scaleY(${Math.max(0.7, strapStretch)})`;
+
+        requestAnimationFrame(animate);
+      }
+
+      rig.addEventListener("mousedown", onPointerDown);
+      window.addEventListener("mousemove", onPointerMove);
+      window.addEventListener("mouseup", onPointerUp);
+
+      rig.addEventListener("touchstart", onPointerDown, { passive: false });
+      window.addEventListener("touchmove", onPointerMove, { passive: false });
+      window.addEventListener("touchend", onPointerUp);
+
+      animate();
+    })();
+  </script>
+</body>
+
+</html>

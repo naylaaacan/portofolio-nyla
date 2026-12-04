@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Nayla</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Comic+Neue:ital,wght@0,700;1,700&family=Fredoka:wght@600;700&family=Patrick+Hand&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./../css/about.css">
+</head>
+
+<body>
+  <div class="stage">
+    <main class="canvas">
+
+      <!-- Dekorasi latar atas (senada dengan gelombang atas Contact + cookies di sudut) -->
+      <div class="deco warm-top-left"></div>
+      <div class="deco petal petal-1"></div>
+      <div class="deco petal petal-2"></div>
+      <div class="deco petal petal-3"></div>
+      <div class="deco bubble bubble-1"></div>
+      <div class="deco bubble bubble-2"></div>
+
+      <svg class="deco top-waves" viewBox="0 0 150 30" aria-hidden="true">
+        <path d="M2 18Q30 0 60 12T120 12T148 4"></path>
+        <path d="M2 24Q30 6 60 18T120 18T148 10"></path>
+        <path d="M12 28Q40 12 70 22T130 22"></path>
+      </svg>
+
+      <!-- Dekorasi cookies sudut kiri atas & kanan atas -->
+      <div class="deco cookies-tl" aria-hidden="true">
+        <img class="cookie-img c-tl-1" src="./../assets/images/download (24).png" alt="">
+        <img class="cookie-img c-tl-2" src="./../assets/images/download (24).png" alt="">
+      </div>
+      <div class="deco cookies-tr" aria-hidden="true">
+        <img class="cookie-img c-tr-1" src="./../assets/images/download (24).png" alt="">
+        <img class="cookie-img c-tr-2" src="./../assets/images/download (24).png" alt="">
+      </div>
+
+      <!-- Dekorasi gelombang bawah & garis kiri bawah / kanan bawah -->
+      <svg class="deco bottom-loops" viewBox="0 0 1021 120" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M0 118C40 40 120 10 190 70S240 120 200 80S210 15 270 40S350 118 420 100S520 40 560 20S620 20 680 100S720 118 740 70S790 20 840 70S900 118 1021 90">
+        </path>
+      </svg>
+
+      <svg class="deco wave-lines-bl" viewBox="0 0 140 180" aria-hidden="true">
+        <path class="line-orange" d="M6 12C55 32 32 82 78 102S92 152 126 176"></path>
+        <path class="line-cream" d="M2 42C44 62 24 108 66 128S78 164 106 180"></path>
+      </svg>
+
+      <svg class="deco brush-br" viewBox="0 0 80 260" aria-hidden="true">
+        <path d="M44 10C18 48 64 78 26 116S62 174 28 214S52 242 36 256"></path>
+      </svg>
+
+      <!-- NAVBAR ORANYE -->
+      <header class="navbar">
+        <a href="./home.html" class="brand" aria-label="Nayla - beranda">
+          <!-- GANTI src DI BAWAH DENGAN IKON PORTOFOLIO ANDA -->
+          <img class="brand-logo" src="./../assets/images/ikon.png" alt="Icon Portofolio">
+          <span class="brand-name">Nayla</span>
+        </a>
+
+        <nav class="navigation" aria-label="Navigasi utama">
+          <a href="./home.html" class="n-home">Home</a>
+          <a href="./aboutme.html" class="n-about active" aria-current="page">About me</a>
+          <a href="./index (5).html" class="n-skills">Skills</a>
+          <a href="./kontak.html" class="n-contact">Kontak</a>
+          <a href="./projek.html" class="n-project">Projek</a>
+        </nav>
+
+        <div class="nav-right">
+          <form class="search-box" onsubmit="return false;">
+            <input type="text" placeholder="" aria-label="Cari">
+            <button type="submit" class="search-btn" aria-label="Tombol cari">
+              <!-- GANTI src DI BAWAH JIKA INGIN MENGGANTI IKON SEARCH -->
+              <img class="search-icon-img"
+                src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b1820' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='7'/><line x1='21' y1='21' x2='16.65' y2='16.65'/></svg>"
+                alt="Cari">
+            </button>
+          </form>
+
+          <!-- Tombol Mode Gelap -->
+          <button class="moon-button" id="themeToggle" type="button" aria-label="Mode gelap" aria-pressed="false"
+            title="Ganti ke mode gelap">
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- ID CARD LANYARD INTERAKTIF DI SEBELAH KIRI (BISA DITARIK & BERGOYANG) -->
+      <div class="lanyard-anchor" id="lanyardAnchor">
+        <!-- Tali Lanyard Putih -->
+        <div class="lanyard-strap" id="lanyardStrap"></div>
+
+        <!-- Pengait Besi + Kartu ID Putih -->
+        <div class="id-card-rig" id="idCardRig" title="Tarik & goyangkan ID Card!">
+          <!-- Pengait logam -->
+          <div class="metal-clip">
+            <div class="clip-ring"></div>
+            <div class="clip-hook"></div>
+          </div>
+
+          <!-- Bintang kuning di kiri atas ID card -->
+          <span class="id-star-gold" aria-hidden="true">★</span>
+
+          <!-- Stiker coklat kecil di kanan atas ID card -->
+          <div class="id-choco-stickers" aria-hidden="true">
+            <span class="choco-sq sq-pink"></span>
+            <span class="choco-sq sq-brown"></span>
+          </div>
+
+          <!-- Bingkai Kartu ID Putih -->
+          <div class="id-card-body">
+            <div class="id-slot"></div>
+            <div class="id-photo-box">
+              <!-- GANTI src DI BAWAH DENGAN FOTO ID CARD ANDA -->
+              <img src="./../assets/images/nayla.jpeg" alt="Foto ID Card" draggable="false">
+            </div>
+          </div>
+
+          <!-- Foto lingkaran kecil di pojok kanan bawah ID card -->
+          <div class="id-mini-circle">
+            <!-- GANTI src DI BAWAH DENGAN FOTO KECIL POJOK ID CARD -->
+            <img src="./../assets/images/2.jpg" alt="Foto Mini" draggable="false">
+          </div>
+        </div>
+      </div>
+
+      <!-- KONTEN UTAMA ABOUT ME (TENGAH) -->
+      <section class="about-content" aria-labelledby="about-heading">
+        <div class="about-pill-header">
+          <h1 id="about-heading">ABOUT <span class="me-red">ME</span></h1>
+          <span class="brown-heart" aria-hidden="true">🤎</span>
+        </div>
+
+        <div class="about-text-block">
+          <p class="intro-line">Kenali Saya Lebih Dekat! ♡</p>
+
+          <p class="para">
+            Halo! Perkenalkan, nama saya Nayla. Saya adalah pribadi yang senang mencoba hal-hal baru, memiliki
+            rasa<br>
+            &nbsp;&nbsp;ingin tahu yang tinggi, serta selalu tertarik untuk mempelajari berbagai hal. Saya percaya bahwa
+            setiap orang memiliki perjalanan dan impian masing-masing.<br>
+            &nbsp;&nbsp;Oleh karena itu, saya selalu berusaha mengembangkan kemampuan diri, menambah pengalaman, dan
+            menjadi pribadi yang lebih baik.
+          </p>
+
+          <p class="section-heading">✦ Biodata Diri</p>
+          <ul class="bio-list">
+            <li>Nama Lengkap: Nayla Putri Nurhasana</li>
+            <li>Tempat, Tanggal Lahir: 24 November 2007</li>
+            <li>Alamat: Palopo</li>
+            <li>Hobi: memasak, baca novel, dan nonton drakor</li>
+            <li>Cita-cita: Jadi orang sukses</li>
+          </ul>
+
+          <p class="section-heading">✦ Kepribadian</p>
+          <p class="para">
+            Saya merupakan pribadi yang senang belajar, mudah beradaptasi, dan terbuka terhadap pengalaman baru. Saya
+            juga berusaha menjadi seseorang yang bertanggung jawab dan tidak mudah menyerah dalam menghadapi tantangan.
+          </p>
+
+          <p class="section-heading heart-heading">
+            <span class="side-brown-heart" aria-hidden="true">🤎</span>
+            ✦ Cita-cita dan Harapan
+          </p>
+          <p class="para">
+            Saya memiliki impian untuk meraih kesuksesan dan membanggakan orang-orang terdekat. Saya ingin terus
+            belajar, mengembangkan potensi diri, serta mewujudkan cita-cita melalui usaha, doa, dan kerja keras.<br>
+            “Jangan takut bermimpi besar, karena setiap kesuksesan selalu dimulai dari langkah kecil.” <span
+              class="inline-heart">🤎</span>
+          </p>
+        </div>
+
+        <!-- Stiker bintang lucu di kanan bawah teks -->
+        <div class="bottom-star-stickers" aria-hidden="true">
+          <!-- GANTI src DI BAWAH DENGAN STIKER BINTANG ANDA -->
+          <img class="star-sticker-img"
+            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 70'><polygon points='35,6 43,23 62,25 48,38 52,57 35,48 18,57 22,38 8,25 27,23' fill='%23ffe699' stroke='%23e0b85c' stroke-width='2'/><circle cx='30' cy='34' r='2' fill='%234a2e1b'/><circle cx='40' cy='34' r='2' fill='%234a2e1b'/><polygon points='85,8 93,25 112,27 98,40 102,59 85,50 68,59 72,40 58,27 77,25' fill='%23c68b63' stroke='%238c5838' stroke-width='2'/><circle cx='80' cy='36' r='2' fill='%23fff'/><circle cx='90' cy='36' r='2' fill='%23fff'/></svg>"
+            alt="Stiker Bintang">
+        </div>
+      </section>
+
+      <!-- KOLOM KANAN: FOTO LINGKARAN BESAR + FOTO LINGKARAN KECIL + BINTANG KUNING -->
+      <aside class="right-photos" aria-label="Galeri Foto">
+        <!-- Stiker croissant / ikon kecil di kiri atas foto lingkaran -->
+        <img class="croissant-sticker"
+          src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 50'><ellipse cx='40' cy='28' rx='28' ry='14' fill='%23e8a458' stroke='%23a66324' stroke-width='2'/><path d='M24 20q16-8 32 0M20 28q20-6 40 0' stroke='%23a66324' stroke-width='2' fill='none'/></svg>"
+          alt="Stiker">
+
+        <!-- Foto Lingkaran Besar -->
+        <div class="circle-photo-main">
+          <!-- GANTI src DI BAWAH DENGAN FOTO LINGKARAN UTAMA ANDA -->
+          <img src="./../assets/images/3.jpg" alt="Foto Leandro">
+        </div>
+
+        <!-- Foto Lingkaran Kecil (tumpang tindih kanan bawah) -->
+        <div class="circle-photo-sub">
+          <!-- GANTI src DI BAWAH DENGAN FOTO LINGKARAN KECIL ANDA -->
+          <img src="./../assets/images/44.jpg" alt="Foto Tambahan">
+        </div>
+
+        <!-- 2 Bintang Kuning di bawah foto lingkaran -->
+        <div class="yellow-stars-right" aria-hidden="true">
+          <span class="ystar y-sm">★</span>
+          <span class="ystar y-lg">★</span>
+        </div>
+      </aside>
+
+    </main>
+  </div>
+
+  <!-- SCRIPT DARK MODE + FISIKA TARIK & GOYANG ID CARD -->
+  <script src="./portfolio.js"></script>
+  <script>
+    /* Fisika Tarik & Goyangkan ID Card (Spring + Pendulum) */
+    (function () {
+      const rig = document.getElementById("idCardRig");
+      const strap = document.getElementById("lanyardStrap");
+      if (!rig || !strap) return;
+
+      let isDragging = false;
+      let startX = 0, startY = 0;
+      let posX = 0, posY = 0;
+      let velX = 0, velY = 0;
+      let angle = 0, velAngle = 0;
+
+      const stiffness = 0.08;
+      const damping = 0.86;
+      const baseStrapHeight = 115;
+
+      function onPointerDown(e) {
+        isDragging = true;
+        rig.classList.add("dragging");
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        startX = clientX - posX;
+        startY = clientY - posY;
+      }
+
+      function onPointerMove(e) {
+        if (!isDragging) return;
+        e.preventDefault();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+
+        const nextX = clientX - startX;
+        const nextY = clientY - startY;
+
+        const clampedX = Math.max(-130, Math.min(200, nextX));
+        const clampedY = Math.max(-35, Math.min(150, nextY));
+
+        velX = (clampedX - posX) * 0.6;
+        velY = (clampedY - posY) * 0.6;
+        posX = clampedX;
+        posY = clampedY;
+
+        angle = Math.max(-28, Math.min(28, -posX * 0.14));
+      }
+
+      function onPointerUp() {
+        if (!isDragging) return;
+        isDragging = false;
+        rig.classList.remove("dragging");
+        velAngle = -posX * 0.05;
+      }
+
+      function animate() {
+        if (!isDragging) {
+          const forceX = -posX * stiffness;
+          const forceY = -posY * stiffness;
+          velX = (velX + forceX) * damping;
+          velY = (velY + forceY) * damping;
+          posX += velX;
+          posY += velY;
+
+          const targetAngle = -posX * 0.14;
+          const forceAngle = (targetAngle - angle) * 0.12;
+          velAngle = (velAngle + forceAngle) * 0.88;
+          angle += velAngle;
+        }
+
+        rig.style.transform = `translate(${posX}px, ${posY}px) rotate(${angle}deg)`;
+
+        const strapAngle = Math.atan2(-posX, baseStrapHeight + posY) * (180 / Math.PI);
+        const strapStretch = Math.hypot(posX, baseStrapHeight + posY) / baseStrapHeight;
+        strap.style.transform = `translateX(-50%) rotate(${strapAngle}deg) scaleY(${Math.max(0.7, strapStretch)})`;
+
+        requestAnimationFrame(animate);
+      }
+
+      rig.addEventListener("mousedown", onPointerDown);
+      window.addEventListener("mousemove", onPointerMove);
+      window.addEventListener("mouseup", onPointerUp);
+
+      rig.addEventListener("touchstart", onPointerDown, { passive: false });
+      window.addEventListener("touchmove", onPointerMove, { passive: false });
+      window.addEventListener("touchend", onPointerUp);
+
+      animate();
+    })();
+  </script>
+</body>
+
+</html>

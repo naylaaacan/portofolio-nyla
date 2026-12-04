@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Kuis Interaktif | Fitra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Comic+Neue:ital,wght@0,700;1,700&family=Fredoka:wght@600;700&family=Patrick+Hand&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="./kuis.css">
+</head>
+
+<body>
+  <div class="stage">
+    <main class="canvas">
+
+      <!-- Dekorasi sudut & gelombang atas (senada dengan halaman Contact) -->
+      <div class="deco corner-blob corner-tl"></div>
+      <div class="deco corner-blob corner-tr"></div>
+      <div class="deco corner-blob corner-bl"></div>
+      <div class="deco corner-blob corner-br"></div>
+
+      <!-- Garis gelombang tipis di pojok kiri atas & kanan bawah -->
+      <svg class="deco corner-lines-tl" viewBox="0 0 320 210" aria-hidden="true">
+        <path class="thick-line" d="M0 72C45 92 105 90 132 52C155 20 125 -5 105 0"></path>
+        <path class="thin-line" d="M190 0C198 48 165 92 120 112C70 134 35 162 20 205"></path>
+        <path class="thin-line" d="M275 0C280 55 245 105 190 128C135 150 92 175 75 210"></path>
+      </svg>
+
+      <svg class="deco corner-lines-br" viewBox="0 0 320 240" aria-hidden="true">
+        <path class="thin-line" d="M320 65C265 62 230 98 228 142C226 185 185 212 135 238"></path>
+        <path class="thin-line" d="M320 105C280 104 256 132 255 168C254 202 224 222 185 240"></path>
+        <path class="thick-line" d="M235 240C245 195 278 168 320 165"></path>
+      </svg>
+
+      <!-- Gelombang tipis di bagian atas (mirip halaman Contact) -->
+      <svg class="deco top-waves" viewBox="0 0 150 30" aria-hidden="true">
+        <path d="M2 18Q30 0 60 12T120 12T148 4"></path>
+        <path d="M2 24Q30 6 60 18T120 18T148 10"></path>
+        <path d="M12 28Q40 12 70 22T130 22"></path>
+      </svg>
+
+      <!-- Taburan bintang coklat gelap di kanan atas & kiri bawah -->
+      <div class="deco stars-tr" aria-hidden="true">
+        <span class="star big" style="top:0; left:105px; transform:rotate(14deg);">★</span>
+        <span class="star sm" style="top:32px; left:30px; transform:rotate(-10deg);">★</span>
+        <span class="star big" style="top:66px; left:0; transform:rotate(-18deg);">★</span>
+        <span class="star md" style="top:72px; left:72px; transform:rotate(12deg);">★</span>
+        <span class="star sm" style="top:76px; left:135px; transform:rotate(-8deg);">★</span>
+        <span class="star sm" style="top:112px; left:105px; transform:rotate(20deg);">★</span>
+        <span class="star xs" style="top:84px; left:245px; transform:rotate(8deg);">★</span>
+      </div>
+
+      <div class="deco stars-bl" aria-hidden="true">
+        <span class="star big" style="top:0; left:28px; transform:rotate(-14deg);">★</span>
+        <span class="star xs" style="top:28px; left:80px; transform:rotate(12deg);">★</span>
+        <span class="star sm" style="top:60px; left:48px; transform:rotate(-8deg);">★</span>
+        <span class="star xs" style="top:105px; left:50px; transform:rotate(16deg);">★</span>
+        <span class="star md" style="top:84px; left:92px; transform:rotate(18deg);">★</span>
+        <span class="star sm" style="top:138px; left:82px; transform:rotate(-12deg);">★</span>
+        <span class="star md" style="top:196px; left:46px; transform:rotate(-15deg);">★</span>
+        <span class="star xs" style="top:224px; left:104px; transform:rotate(10deg);">★</span>
+        <span class="star xs" style="top:242px; left:142px; transform:rotate(-18deg);">★</span>
+      </div>
+
+      <!-- Top Bar: Tombol Back, Breadcrumb, dan Tombol Mode Gelap -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="./projek.html" class="back-btn" aria-label="Kembali ke halaman projects">
+            <span class="back-arrow">&larr;</span>
+            <span>back</span>
+          </a>
+
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="./projek.html" class="crumb-parent">Projects</a>
+            <span class="crumb-sep">&gt;</span>
+            <span class="crumb-current">Web Kuis interaktif</span>
+          </nav>
+        </div>
+
+        <button
+          class="moon-button"
+          id="themeToggle"
+          type="button"
+          aria-label="Mode gelap"
+          aria-pressed="false"
+          title="Ganti ke mode gelap"
+        >
+          <span aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <!-- Kolom Kiri: Judul, Kartu Deskripsi Coklat, dan Technologies Used -->
+      <section class="info-column" aria-labelledby="project-title">
+        <h1 id="project-title" class="project-title">WEB KUIS INTERAKTIF</h1>
+
+        <div class="desc-card">
+          <p>
+            WEB KUIS INTERAKTIF ADALAH WEBSITE KUIS<br>
+            YANG MEMUNGKINKAN PENGUNJUNG UNTUK<br>
+            LANGSUNG MEMILIH JAWABAN, MENDAPATKAN<br>
+            NILAI, DAN MELIHAT HASILNYA SECARA<br>
+            LANGSUNG. WEB INI TAMPILAN DAN KUISNYA<br>
+            DAPAT DIGUNAKAN DENGAN MUDAH DAN<br>
+            MENYENANGKAN
+          </p>
+        </div>
+
+        <div class="tech-section">
+          <h2 class="tech-heading">
+            <span class="code-tag">&lt;/&gt;</span>
+            <span>Technologies Used</span>
+          </h2>
+
+          <div class="tech-pills">
+            <span class="tech-pill">HTML</span>
+            <span class="tech-pill">CSS</span>
+            <span class="tech-pill">JS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kolom Kanan: Kartu Pratinjau Proyek (Bisa Diganti Fotonya) -->
+      <figure class="preview-card">
+        <!-- GANTI src DI BAWAH DENGAN SCREENSHOT WEB KUIS INTERAKTIF ANDA -->
+        <img src="./../Screenshot 2026-11-20 134829.png" alt="Pratinjau Web Kuis Interaktif">
+      </figure>
+
+      <!-- Maskot Kelinci di Pojok Kanan Bawah -->
+      <div class="bunny-mascot" aria-hidden="true">
+        <!-- GANTI src DI BAWAH DENGAN GAMBAR KELINCI / IKON ANDA -->
+        <img src="./download (49).png" alt="Ilustrasi Kelinci">
+      </div>
+
+    </main>
+  </div>
+
+  <!-- SCRIPT MODE GELAP -->
+  <script src="./portfolio.js"></script>
+</body>
+</html>
